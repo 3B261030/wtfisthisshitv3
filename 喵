@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>我的個人網站</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background-color: #f5f5f5;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      margin: 100px auto;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>陳恩亮</h1>
+    <p>學生 / 工程師</p>
+    <p>這是我的個人簡介網站！</p>
+  </div>
+</body>
+</html>
